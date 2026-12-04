@@ -1,6 +1,6 @@
 # Project S · P07 · Rank-informed pair sorting
 
-Miaozhen Yu (俞缪臻) · [Project S directory](https://github.com/EternalYMZ/Optimal-mean-costs-of-three-pass-Shellsort/blob/main/PROJECT-S.md)
+Miaozhen Yu (俞缪臻) · [Project S directory](https://github.com/EternalYMZ/Project-S)
 
 For every input and prescribed sequence of slot pairs, the actual successful exchanges, final ordinary insertion shifts and intervening-key corrections sum to the original insertion shifts. For disjoint pairs fixed in advance on a uniform permutation of distinct keys, Lean proves that the expected sum of successful exchanges and final shifts is n(n−1)/4 − (1/3)Σ(j−i−1). For fixed pair count it also identifies the maximum total interior span and an attaining matching. Rank-informed pairing is a separate problem.
 
